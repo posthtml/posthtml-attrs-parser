@@ -6,3 +6,8 @@ updates:
     interval: "weekly"
   target-branch: "master"
   open-pull-requests-limit: 10
+  groups:
+    vitest:
+      patterns:
+        - "vitest"
+        - "@vitest/coverage-v8"
