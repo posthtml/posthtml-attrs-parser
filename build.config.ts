@@ -4,7 +4,5 @@ export default defineBuildConfig({
   rollup: {
     emitCJS: true,
   },
-  rootDir: './lib',
-  outDir: '../dist',
-  entries: ['index.js'],
+  entries: [{ input: './lib/index.js', name: 'index' }],
 })
